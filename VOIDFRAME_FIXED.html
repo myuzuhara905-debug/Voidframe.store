@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <title>VOIDFRAME — Pixel Digital Store</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+:root{--bg:#090d18;--panel:#101827;--line:#24354b;--ice:#91d8ff;--muted:#8d9caf;--white:#edf5ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:'Space Grotesk',Arial,sans-serif}a{color:inherit;text-decoration:none}.scanlines{position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.055;background:repeating-linear-gradient(0deg,transparent 0 3px,#9bcfff 4px);mix-blend-mode:screen}.topbar{height:76px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#090d18eF;position:sticky;top:0;z-index:10}.brand{display:flex;gap:10px;align-items:center;font-weight:700;letter-spacing:2px;font-size:17px}.brand-mark{width:34px;height:34px;border:1px solid var(--ice);display:grid;place-items:center;color:var(--ice);font-family:'Press Start 2P';font-size:14px;box-shadow:3px 3px 0 #31516b}.brand small{display:block;font-size:8px;color:var(--muted);letter-spacing:2px;margin-top:4px}.ice{color:var(--ice)}nav{display:flex;gap:32px;font-size:11px;letter-spacing:2px;color:#b8c7d8}nav a:hover{color:var(--ice)}.menu-btn{display:none;background:none;border:0;color:white;font-size:24px}.hero{padding:90px 7vw 25px;min-height:590px;display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center;position:relative}.eyebrow{font-family:'Press Start 2P';font-size:9px;line-height:1.8;color:var(--ice);letter-spacing:1px}.hero h1{font-size:clamp(38px,6vw,76px);line-height:.98;letter-spacing:-3px;margin:22px 0}.hero h1 span{color:var(--ice)}.hero-desc{color:var(--muted);max-width:360px;line-height:1.7;margin-bottom:30px}.primary-btn,.buy-btn{display:inline-flex;align-items:center;justify-content:space-between;gap:28px;background:var(--ice);color:#08111d;border:0;padding:15px 18px;font-weight:700;font-size:11px;letter-spacing:1px;cursor:pointer}.hero-art{height:360px;position:relative;overflow:hidden;border:1px solid #31516b;background:linear-gradient(#101d37 0%,#203a5a 54%,#d17b83 55%,#253c5a 72%,#101827 100%);box-shadow:12px 12px 0 #13263b}.moon{position:absolute;width:78px;height:78px;border-radius:50%;background:#c7eaff;right:18%;top:15%;box-shadow:0 0 35px #8acfff88}.stars{position:absolute;top:8%;left:8%;font-family:monospace;color:#d5edff;line-height:2.5}.sunset{position:absolute;left:0;right:0;top:55%;height:2px;background:#ffd1c0}.city{position:absolute;bottom:20%;width:100%;height:42%;background-repeat:repeat-x;image-rendering:pixelated}.city-back{opacity:.65;background:linear-gradient(90deg,transparent 0 4%,#172944 4% 9%,transparent 9% 12%,#172944 12% 19%,transparent 19% 22%,#172944 22% 29%,transparent 29% 34%,#172944 34% 41%,transparent 41% 45%,#172944 45% 54%,transparent 54% 59%,#172944 59% 67%,transparent 67% 71%,#172944 71% 80%,transparent 80% 85%,#172944 85% 94%,transparent 94%);clip-path:polygon(0 25%,8% 25%,8% 0,19% 0,19% 34%,30% 34%,30% 8%,42% 8%,42% 28%,53% 28%,53% 0,67% 0,67% 35%,78% 35%,78% 10%,91% 10%,91% 28%,100% 28%,100% 100%,0 100%)}.city-front{bottom:0;height:32%;background:#0b1424;clip-path:polygon(0 35%,12% 35%,12% 0,24% 0,24% 50%,37% 50%,37% 20%,51% 20%,51% 0,65% 0,65% 40%,78% 40%,78% 10%,91% 10%,91% 30%,100% 30%,100% 100%,0 100%)}.road{position:absolute;bottom:0;left:40%;width:30%;height:22%;background:#263e5b;clip-path:polygon(35% 0,65% 0,100% 100%,0 100%)}.art-label{position:absolute;bottom:12px;left:14px;font:8px 'Press Start 2P';color:#d5edff}.hero-foot{grid-column:1/-1;display:flex;justify-content:space-between;color:#66778e;font-size:9px;letter-spacing:2px;margin-top:18px}.section{padding:95px 7vw}.section-head{display:flex;align-items:end;justify-content:space-between}.section h2,.faq h2{font-size:clamp(32px,5vw,54px);margin:12px 0 25px;letter-spacing:-2px}.count{font:10px 'Press Start 2P';color:var(--muted)}.filters{display:flex;gap:9px;margin:20px 0 28px;flex-wrap:wrap}.filter{background:transparent;border:1px solid var(--line);color:#aab9ca;padding:10px 14px;font:9px 'Press Start 2P';font-size:8px}.filter.active,.filter:hover{border-color:var(--ice);color:var(--ice)}.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.product-card{background:var(--panel);border:1px solid var(--line);padding:12px}.product-art{height:230px;position:relative;overflow:hidden;image-rendering:pixelated}.art-one{background:linear-gradient(#101b34 0 58%,#bd7582 58% 62%,#1a304a 62%);}.pixel-moon{position:absolute;right:20%;top:15%;width:58px;height:58px;background:#c5eaff;box-shadow:0 0 28px #b1e6ff88}.pixel-mountain{position:absolute;bottom:0;width:100%;height:62%;background:#12243c;clip-path:polygon(0 65%,20% 20%,34% 60%,54% 0,75% 60%,90% 30%,100% 58%,100% 100%,0 100%)}.art-two{background:linear-gradient(135deg,#13243d,#345a76 55%,#a0c8d9)}.sprite{position:absolute;width:48px;height:70px;bottom:55px;background:#18253b;box-shadow:inset 0 0 0 8px #7fc6e8;clip-path:polygon(25% 0,75% 0,100% 22%,85% 45%,100% 100%,0 100%,15% 45%,0 22%)}.sprite-a{left:18%;transform:scale(.8)}.sprite-b{left:43%;background:#27334a;box-shadow:inset 0 0 0 8px #d49aa4}.sprite-c{right:16%;transform:scale(.9);box-shadow:inset 0 0 0 8px #b5d6a1}.art-tag{position:absolute;left:12px;bottom:12px;background:#09111ddc;padding:8px;font:8px 'Press Start 2P';color:var(--ice)}.product-info{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:17px}.product-type{font:8px 'Press Start 2P';color:var(--ice);margin:0 0 9px}.product-info h3{margin:0;font-size:20px}.product-info strong{font-size:13px;white-space:nowrap}.product-desc{color:var(--muted);font-size:12px;line-height:1.6;min-height:40px}.buy-btn{width:100%;background:#18283d;color:var(--ice);border:1px solid #2b4964;margin-top:8px}.buy-btn:hover{background:#223b56}.demo-note{font-size:11px;color:#73849a;margin-top:18px}.manifesto{padding:85px 7vw;background:#101827;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.manifesto h2{font-size:clamp(38px,6vw,68px);line-height:1.08;margin:20px 0}.manifesto h2 span{color:var(--ice)}.manifesto>p:not(.eyebrow){max-width:480px;color:var(--muted);line-height:1.8}.stats{display:flex;gap:50px;margin-top:42px}.stats b,.stats small{display:block}.stats b{font:11px 'Press Start 2P';color:var(--ice)}.stats small{font-size:9px;color:var(--muted);margin-top:10px;letter-spacing:1px}.faq details{border-top:1px solid var(--line);padding:18px 0;color:#dbe7f5}.faq summary{cursor:pointer;font-weight:600}.faq details p{color:var(--muted);font-size:13px;line-height:1.7;max-width:600px}footer{padding:30px 7vw;display:flex;align-items:center;justify-content:space-between;gap:20px;border-top:1px solid var(--line)}footer p{font-size:9px;letter-spacing:1px;color:var(--muted)}.footer-brand{font-size:14px}dialog{max-width:420px;width:calc(100% - 32px);background:#101827;color:var(--white);border:1px solid #42617c;padding:28px}dialog::backdrop{background:#02050bcc}.close{float:right;background:none;border:0;color:white;font-size:25px;cursor:pointer}dialog p:not(.eyebrow){color:var(--muted);line-height:1.7;font-size:13px}dialog .primary-btn{margin-top:12px}
+@media(max-width:700px){.topbar{height:65px;padding:0 5vw}.menu-btn{display:block}nav{display:none;position:absolute;top:64px;left:0;right:0;background:#101827;padding:20px 7vw;flex-direction:column;gap:20px;border-bottom:1px solid var(--line)}nav.open{display:flex}.hero{padding:65px 6vw 25px;grid-template-columns:1fr;gap:30px}.hero h1{font-size:46px}.hero-art{height:280px}.hero-foot{font-size:7px}.section{padding:70px 6vw}.products{grid-template-columns:1fr}.product-art{height:240px}.stats{gap:22px;flex-wrap:wrap}.stats b{font-size:9px}footer{padding:25px 6vw;align-items:flex-start;flex-direction:column}}
+
+  </style>
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">V</span><span>VOID<span class="ice">FRAME</span><small>PIXEL DIGITAL STORE</small></span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Buka menu">☰</button>
+    <nav id="nav">
+      <a href="#shop">STORE</a><a href="#about">ABOUT</a><a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">[ DIGITAL WORLDS / EST. 2026 ]</p>
+        <h1>ENTER THE<br><span>PIXEL WORLD.</span></h1>
+        <p class="hero-desc">Wallpaper dan creative assets untuk perangkat dan dunia digitalmu.</p>
+        <a class="primary-btn" href="#shop">EXPLORE STORE <b>↘</b></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Ilustrasi kota pixel art malam hari">
+        <div class="moon"></div><div class="stars">✦　·　✧　　✦<br>　·　✦　　·　✧</div>
+        <div class="sunset"></div>
+        <div class="city city-back"></div><div class="city city-front"></div>
+        <div class="road"></div>
+        <div class="art-label">VOID SECTOR / 001</div>
+      </div>
+      <div class="hero-foot"><span>DESIGNED FOR YOUR SCREEN</span><span>SCROLL TO DISCOVER ↓</span></div>
+    </section>
+
+    <section class="section" id="shop">
+      <div class="section-head">
+        <div><p class="eyebrow">[ THE COLLECTION ]</p><h2>Digital <span class="ice">Goods.</span></h2></div>
+        <span class="count">01 — 02</span>
+      </div>
+      <div class="filters" role="group" aria-label="Filter produk">
+        <button class="filter active" data-filter="all">ALL ITEMS</button>
+        <button class="filter" data-filter="wallpaper">WALLPAPER</button>
+        <button class="filter" data-filter="assets">ASSETS</button>
+      </div>
+      <div class="products" id="products">
+        <article class="product-card" data-category="wallpaper">
+          <div class="product-art art-one"><span class="pixel-moon"></span><span class="pixel-mountain"></span><span class="art-tag">WALLPAPER PACK</span></div>
+          <div class="product-info"><div><p class="product-type">VF / WALLPAPER 001</p><h3>Midnight Valley</h3></div><strong>Rp15.000</strong></div>
+          <p class="product-desc">Paket wallpaper pixel art bernuansa malam. Contoh produk / belum berisi file unduhan.</p>
+          <button class="buy-btn" data-product="Midnight Valley">VIEW PRODUCT <span>↗</span></button>
+        </article>
+        <article class="product-card" data-category="assets">
+          <div class="product-art art-two"><div class="sprite sprite-a"></div><div class="sprite sprite-b"></div><div class="sprite sprite-c"></div><span class="art-tag">PNG ASSET PACK</span></div>
+          <div class="product-info"><div><p class="product-type">VF / ASSETS 001</p><h3>Little Pixel Kit</h3></div><strong>Rp12.000</strong></div>
+          <p class="product-desc">Konsep paket elemen pixel art transparan untuk proyek kreatif.</p>
+          <button class="buy-btn" data-product="Little Pixel Kit">VIEW PRODUCT <span>↗</span></button>
+        </article>
+      </div>
+      <p class="demo-note">※ Produk di atas masih contoh tampilan. File final dan pembayaran belum diaktifkan.</p>
+    </section>
+
+    <section class="manifesto" id="about">
+      <p class="eyebrow">[ OUR PHILOSOPHY ]</p>
+      <h2>Small pixels.<br><span>Infinite worlds.</span></h2>
+      <p>VOIDFRAME adalah ruang kecil untuk karya digital orisinal. Dibuat dengan detail, imajinasi, dan sedikit nuansa nostalgia.</p>
+      <div class="stats"><div><b>PIXEL</b><small>OUR STYLE</small></div><div><b>ORIGINAL</b><small>OUR RULE</small></div><div><b>∞</b><small>OUR WORLD</small></div></div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <p class="eyebrow">[ NEED TO KNOW ]</p><h2>Quick <span class="ice">FAQ.</span></h2>
+      <details><summary>Bagaimana cara membeli?</summary><p>Saat toko sudah aktif, pilih produk, lakukan pembayaran melalui penyedia pembayaran resmi, lalu unduh file setelah transaksi terverifikasi.</p></details>
+      <details><summary>Apakah produk langsung tersedia?</summary><p>Belum untuk versi demo ini. File produk dan sistem pengiriman akan ditambahkan setelah katalog siap.</p></details>
+      <details><summary>Apakah semua karya orisinal?</summary><p>Target VOIDFRAME adalah menjual karya sendiri atau aset yang memiliki izin penggunaan komersial.</p></details>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">V</span><span>VOID<span class="ice">FRAME</span><small>FRAME YOUR WORLD.</small></span></a><p>© 2026 VOIDFRAME. MADE OF PIXELS.</p></footer>
+
+  <dialog id="productDialog">
+    <button class="close" id="closeDialog" aria-label="Tutup">×</button>
+    <p class="eyebrow">[ PRODUCT PREVIEW ]</p><h2 id="dialogTitle">Product</h2>
+    <p>Ini masih etalase demo. Pembelian belum tersedia sampai file produk, metode pembayaran, dan pengiriman otomatis dikonfigurasi.</p>
+    <button class="primary-btn" id="okDialog">GOT IT</button>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
