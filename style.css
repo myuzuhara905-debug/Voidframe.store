@@ -60,3 +60,38 @@ body {
   position: relative;
   z-index: 3;
 }
+
+.product-modal {
+  width: min(430px, calc(100% - 30px));
+  max-height: 90vh;
+  overflow-y: auto;
+  border: 1px solid #42617c;
+  background: #101827;
+  color: #edf5ff;
+  padding: 24px;
+  box-shadow: 0 0 40px #000b;
+}
+
+.modal-wallpaper {
+  width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  display: block;
+  margin: 20px 0;
+  background: #090d18;
+}
+
+.modal-price {
+  color: #91d8ff;
+}
+
+.modal-description {
+  color: #8d9caf;
+  line-height: 1.7;
+  font-size: 13px;
+}
+
+.product-modal .demo-note {
+  text-align: center;
+  font-size: 9px;
+}
