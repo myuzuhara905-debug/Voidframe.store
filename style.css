@@ -6,3 +6,10 @@ body {
   background: #090d18 !important;
   color: #edf5ff !important;
 }
+.art-one img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  image-rendering: pixelated;
+}
