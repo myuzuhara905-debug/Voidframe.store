@@ -13,3 +13,23 @@ body {
   display: block;
   image-rendering: pixelated;
 }
+.hero-art {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.hero {
+  overflow: hidden;
+}
+
+.hero-art .city,
+.hero-art .moon,
+.hero-art .sunset,
+.hero-art .stars,
+.hero-art .road {
+  max-width: 100%;
+}
