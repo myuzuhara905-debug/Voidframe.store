@@ -95,12 +95,38 @@ body {
 
   <footer><a class="brand footer-brand" href="#"><span class="brand-mark">V</span><span>VOID<span class="ice">FRAME</span><small>FRAME YOUR WORLD.</small></span></a><p>© 2026 VOIDFRAME. MADE OF PIXELS.</p></footer>
 
-  <dialog id="productDialog">
-    <button class="close" id="closeDialog" aria-label="Tutup">×</button>
-    <p class="eyebrow">[ PRODUCT PREVIEW ]</p><h2 id="dialogTitle">Product</h2>
-    <p>Ini masih etalase demo. Pembelian belum tersedia sampai file produk, metode pembayaran, dan pengiriman otomatis dikonfigurasi.</p>
-    <button class="primary-btn" id="okDialog">GOT IT</button>
-  </dialog>
+<dialog id="productDialog" class="product-modal">
+  <button class="close" id="closeDialog" aria-label="Tutup">×</button>
+
+  <p class="eyebrow">[ VOIDFRAME EXCLUSIVE ]</p>
+
+  <img
+    src="assets/midnight-valley.png"
+    alt="Midnight Valley Wallpaper"
+    class="modal-wallpaper"
+  >
+
+  <p class="product-type">VF / WALLPAPER 001</p>
+  <h2 id="dialogTitle">Midnight Valley</h2>
+
+  <h3 class="modal-price">Rp15.000</h3>
+
+  <p class="modal-description">
+    Jelajahi suasana malam yang tenang melalui
+    wallpaper pixel art bernuansa fantasi.
+    Dibuat untuk memperindah layar perangkatmu.
+  </p>
+
+  <button class="primary-btn" id="okDialog">
+    CLOSE PREVIEW
+  </button>
+
+  <p class="demo-note">
+    DIGITAL PRODUCT / PREVIEW VERSION
+  </p>
+</dialog>
+            
+
   <script src="script.js"></script>
 </body>
 </html>
