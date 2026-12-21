@@ -33,3 +33,30 @@ body {
 .hero-art .road {
   max-width: 100%;
 }
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+}
+
+.hero-art {
+  position: relative;
+  z-index: 0;
+}
+
+.hero-copy,
+.hero-foot {
+  position: relative;
+  z-index: 1;
+}
+
+.section {
+  position: relative;
+  z-index: 2;
+  background: #090d18;
+}
+
+.filters {
+  position: relative;
+  z-index: 3;
+}
